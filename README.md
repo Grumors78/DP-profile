@@ -16,7 +16,7 @@ I enjoy building practical, real-world web tools — from clean, usable interfac
 
 ### 🚀 Currently
 
-- 🏗️ Building **FlashVTU**, a VTU (Virtual Top-Up) platform for the Nigerian market
+- 💊 Building **Pharmacobot**, a pharmacy chatbot / AI assistant
 - 🔧 Deepening my backend skills with Node.js, Express, and MongoDB
 - 🎨 Sharpening my frontend craft with HTML, CSS, and JavaScript
 - 📚 Balancing software development with university coursework
@@ -33,10 +33,18 @@ I enjoy building practical, real-world web tools — from clean, usable interfac
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-### 📌 What I'm Building
+### 📦 What I've Built
 
 #### 💳 FlashVTU
 A VTU (Virtual Top-Up) platform built for the Nigerian market — Node.js/Express/MongoDB backend with an admin dashboard for wallet management, transaction control, and reconciliation.
+
+#### 🏫 BIOS
+A Node.js/Express web application built for a school department, with MongoDB for persistence, Brevo for email, and Cloudinary for image storage. Deployed on Render with automatic deploys on push, plus a student-facing gallery page with a lightbox viewer.
+
+### 📌 What I'm Building
+
+#### 💊 Pharmacobot
+A pharmacy chatbot / AI assistant.
 
 ### 📈 GitHub Statistics
 
