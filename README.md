@@ -49,8 +49,8 @@ A pharmacy chatbot / AI assistant.
 ### 📈 GitHub Statistics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default" alt="GitHub Streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Grumors78&show_icons=true&theme=default" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Grumors78&theme=default" alt="GitHub Streak" height="165" />
 </p>
 
 ### 🤝 Let's Connect
